@@ -4,6 +4,8 @@
 DOMAIN-SUFFIX,steamserver.net
 DOMAIN-SUFFIX,steamusercontent.com
 DOMAIN-KEYWORD,steamcloud
+DOMAIN-KEYWORD,steamcloudquincy
+
 
 # NAME: Steam
 # AUTHOR: blackmatrix7
